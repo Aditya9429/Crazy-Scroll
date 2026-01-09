@@ -1,0 +1,72 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins' , 'sans-serif';
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+  background: #000;
+  color: #fff;
+}
+
+.panel{
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rbga(0,0,0,0.55);
+}
+
+.content{
+  position: relative;
+  text-align: center;
+  animation: fadeUp 1.2s ease;
+}
+
+.content h1{
+  font-size: 4rem;
+}
+
+.content p {
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+.panel-1 {
+  background-image: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+}
+
+.panel-2 {
+  background-image: url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+}
+
+.panel-3 {
+  background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
